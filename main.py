@@ -1,15 +1,11 @@
 
-
-#AIzaSyBxuPoZ-it0T4ohVeTs0Zx8XL1k71S2vmo
-
-
 '''
 -------TO Check available models list -------------
 import google.generativeai as genai
 import os
 
 # Set your key
-os.environ["GOOGLE_API_KEY"] = "AIzaSyBxuPoZ-it0T4ohVeTs0Zx8XL1k71S2vmo"
+os.environ["GOOGLE_API_KEY"] = ""
 genai.configure(api_key=os.environ["GOOGLE_API_KEY"])
 
 # List the models
